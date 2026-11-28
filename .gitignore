@@ -1,9 +1,36 @@
-# Local QA artifacts
+# Local QA / cross-review artifacts
 qa-*.png
 lh*.json
 tmp_frames/
 claude-*.txt
 gemini-*.txt
+CLAUDE_REVIEW_*.md
+FINAL_CLAUDE_REVIEW.txt
+GEMINI_REVIEW_*.md
+GEMINI_WEB_REVIEW_*.txt
+IMPLEMENT_*.txt
+review_prompt.txt
+final_review_prompt.txt
+audit_*.mjs
+audit_*.py
+final_audit.mjs
+verify_*.mjs
+verify_*.ps1
+fix_*.mjs
+check_*.ps1
+extract_*.ps1
+run_*_review.ps1
+run_implementation.ps1
+send_gemini_review.ps1
+scan_gemini_uia.ps1
+launch_gemini_browser.ps1
+read_gemini.mjs
+imgdims.ps1
+inspect_fragments.mjs
+apply_cross_review.mjs
+add_final_sources.mjs
+commit_*.ps1
+amend_no_workflow.ps1
 
 # OS / editor
 .DS_Store
